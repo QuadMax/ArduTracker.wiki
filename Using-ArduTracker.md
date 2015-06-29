@@ -1,0 +1,1 @@
+As there havn´t been implemented a mag sensor you must align your tracker to geographical north pole
