@@ -10,6 +10,6 @@ sorted by priority
 
 
 ### Milestones:
-* pcb design finished
+* [0.1.0] pcb design finished
 
-* Version [0.0.1] released
+* [0.0.1]: released Alpha
