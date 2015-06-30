@@ -3,7 +3,7 @@
 * display / Menu / buttons
 * implementing cesco1´s PSK modem instead FSK
 * buzzer
-* servo invert with jumper on the pcb
+* servo invert with jumper on the uno shield
 
 sorted by priority
 
