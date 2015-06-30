@@ -6,4 +6,4 @@ These are:
 * What is your magnetic delination? search yours [here](http://www.magnetic-declination.com/)
 * Wich Voltage need your Transmitter at audio channel?
 
-After you found out what your Transmitter need, go [here](http://www.sengpielaudio.com/Rechner-spannungsteiler.htm) and calculate your resistors. Start with R (L) = 10kOhm and R (1) = 30kOhm. Only make changes on R (2)! This is important to bring the data signal down from the Arduino´s 5Vpp to the level your transmitter need.
+After you found out what your Transmitter need, go [here](http://www.sengpielaudio.com/Rechner-spannungsteiler.htm) and calculate your resistors. Start with R (L) = 10kOhm and R (1) = 30kOhm. Only make changes on R (2)! This is important to bring the data signal down from the Arduino´s 5Vpp to the level your transmitter needs.
