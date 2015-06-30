@@ -2,4 +2,4 @@
 
 ***
 ### Note: This is an Alpha Version. The core should be working fine. 
-Additional features like a magnetic sensor or a display coming later.
+### Additional features like a magnetic sensor or a display coming later.
