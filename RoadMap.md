@@ -1,4 +1,4 @@
-### Not done:
+# Not done:
 * magnetic sensor___
 * display / Menu / buttons___
 * buzzer
