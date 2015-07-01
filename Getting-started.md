@@ -1,5 +1,13 @@
 ~work in progress~
 
+### What you need
+* A NMEA GPS
+* Arduino Uno
+* Aruino Pro Mini
+* Magnetic sensor
+* 2x 180° Servo
+* some resistors
+
 ### Preparing
 During wait time for our components, we could already start collecting some information wich we will need later on.
 These are:
