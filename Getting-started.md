@@ -7,8 +7,10 @@
 * Magnetic sensor      (optional)
 * Display              (optional)
 * 2x 180° Servo
-* some resistors
-* some capacitor
+* some resistors*
+* some capacitor*
+
+*depends on your system
 
 ### Preparing
 During wait time for our components, we could already start collecting some information wich we will need later on.
