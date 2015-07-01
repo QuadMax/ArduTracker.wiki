@@ -4,7 +4,8 @@
 * A NMEA GPS
 * Arduino Uno
 * Aruino Pro Mini
-* Magnetic sensor
+* Magnetic sensor      (optional)
+* Display              (optional)
 * 2x 180° Servo
 * some resistors
 
