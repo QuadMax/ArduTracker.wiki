@@ -8,6 +8,7 @@
 * Display              (optional)
 * 2x 180° Servo
 * some resistors
+* some capacitor
 
 ### Preparing
 During wait time for our components, we could already start collecting some information wich we will need later on.
