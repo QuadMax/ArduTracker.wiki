@@ -13,7 +13,7 @@
 *depends on your system
 
 ### Preparing
-During wait time for your components, we could already start collecting some information wich we will need later on.
+During wait time for your components, we could already start collecting some information which we will need later on.
 These are:
 * What is your magnetic delination? search yours [here.](http://www.magnetic-declination.com/)
 * Wich Voltage need your Transmitter at audio channel?
