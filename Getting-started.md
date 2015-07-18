@@ -31,4 +31,5 @@ After finishing the case, start to install all electronic components, exept the 
 Time to heat up your soldering iron.
 
 Wire up display and compass and install the components in your box.
-Now solder your PCB.
+
+Now solder your PCB and the part wich comes on your plane / copter
