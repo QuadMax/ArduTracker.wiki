@@ -23,5 +23,6 @@ After you found out what your Transmitter need, go [here](http://www.sengpielaud
 Make sure your GPS gives out at least 2Hz, better 5hz. This could be easily changed with a free software from u-blox.
 
 ### Building
-First start building your Case with the hinge. It is not important which design you are using, as long the hinge works properly. 
+First start building your Case with the hinge. It is not important which design you are using, as long the hinge works properly.
+
 Because there is not one design which works best, there is no ultimate design. But to have an idea how to build your station, you can find two designs in the Alpha folder under Hardware / Designs of this Github page.
