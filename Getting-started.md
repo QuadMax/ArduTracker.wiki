@@ -3,10 +3,11 @@
 ### What you need
 * A NMEA GPS
 * Arduino Uno
-* Aruino Pro Mini
+* 2x Aruino Pro Mini
 * Magnetic sensor      (optional)
 * Display              (optional)
 * 2x 180° Servo
+* PCB
 * some resistors*
 * some capacitor*
 
@@ -27,6 +28,7 @@ First start building your Case with the hinge. It is not important which design 
 Because there is not one design which works best, there is no ultimate design. But to have an idea how to build your station, you can find two designs in the Alpha folder under Hardware / Designs of this Github page.
 
 After finishing the case, start to install all electronic components, exept the Arduino and the compass.
-Time to heat up your soldering iron. 
+Time to heat up your soldering iron.
+
 Wire up display and compass and install the components in your box.
-Now solder your reciever components like the picture you can find in Alpha/Hardware/Schaltbilder/Empfänger.png.
+Now solder your PCB.
