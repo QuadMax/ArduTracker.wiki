@@ -32,4 +32,4 @@ Time to heat up your soldering iron.
 
 Wire up display and compass and install the components in your box.
 
-Now solder your PCB and the part wich comes on your plane / copter. For this, take an 
+Now solder your PCB and the part wich comes on your plane / copter. For this, take an Arduino Pro Mini and sold the components like on the picture transmitter.png under wiring diagrams.
