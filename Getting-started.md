@@ -21,3 +21,6 @@ These are:
 After you found out what your Transmitter need, go [here](http://www.sengpielaudio.com/Rechner-spannungsteiler.htm) and calculate your resistors. Start with R (L) = 10kOhm and R (1) = 30kOhm. Only make changes on R (2)! This is important to bring the data signal down from the Arduino´s 5Vpp to the level your transmitter needs.
 
 Make sure your GPS gives out at least 2Hz, better 5hz. This could be easily changed with a free software from u-blox.
+
+### Building
+First start building your Case with the hinge. It is not important which design you are using, as long the hinge works properly.
