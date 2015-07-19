@@ -1,10 +1,10 @@
 The system has got some indicators, which allow you to see if your system runs correctly.
 
-##  GPS
+# GPS
 Often, GPS has got a tiny led which indicates the recieve of a GPS string.
 Make sure your GPS runs at least with 2Hz, better 5Hz (tested).
 
-## Sending Arduino
+# Sending Arduino
 
 ###Blinking led
 An error accured. Either the Arduino gets no signal from the GPS or the GPS is to slow.
