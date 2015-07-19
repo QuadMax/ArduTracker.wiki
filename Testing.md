@@ -12,3 +12,6 @@ Make sure your GPS puts out 5Hz, which could be easily changed with a u-blox sof
 
 ###Led is on
 Your sending system should work fine. If you have no oszilloscope you could use a voltmeter to determine that the Arduino´s Output is busy.
+
+
+Be aware that a cold GPS start could take up to 2 minutes. Often your GPS has got a tiny battery to safe the last important things to make a much faster start (often under 5 sec!). So check the battery. 
