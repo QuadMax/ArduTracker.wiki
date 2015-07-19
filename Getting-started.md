@@ -3,7 +3,7 @@
 ### What you need
 * A NMEA GPS
 * Arduino Uno
-* 2x Aruino Pro Mini
+* 2x Arduino Pro Mini
 * Magnetic sensor      (optional)
 * Display              (optional)
 * 2x 180° Servo
