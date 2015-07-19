@@ -1,6 +1,4 @@
-~work in progress~
-
-### What you need
+## What you need
 * A NMEA GPS
 * Arduino Uno
 * 2x Arduino Pro Mini
@@ -12,8 +10,7 @@
 * some capacitor*
 
 *depends on your system
-
-### Preparing
+## Preparing
 During wait time for your components, we could already start collecting some information which we will need later on.
 These are:
 * What is your magnetic declination? search yours [here.](http://www.magnetic-declination.com/)
@@ -21,9 +18,11 @@ These are:
 
 After you found out what your Transmitter need, go [here](http://www.sengpielaudio.com/Rechner-spannungsteiler.htm) and calculate your resistors. Start with R (L) = 10kOhm and R (1) = 30kOhm. Only make changes on R (2)! This is important to bring the data signal down from the Arduino´s 5Vpp to the level your transmitter needs.
 
+### Do not use a higher voltage than your transmitter could handle! Everything above will destroy your transmitter.
+
 Make sure your GPS gives out at least 2Hz, better 5hz. This could be easily changed with a free software from u-blox.
 
-### Building
+## Building
 First start building your Case with the hinge. It is not important which design you are using, as long the hinge works properly.
 Because there is not one design which works best, there is no ultimate design. But to have an idea how to build your station, you can find two designs in the Alpha folder under Hardware / Designs of this Github page.
 
