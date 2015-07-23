@@ -12,12 +12,12 @@ Programmers are always welcome
 ***
 
 
-### Milestones [0.1.1]
+### Milestone [0.1.1]
 * New pcb design with power distribution. Now you could power up three more devices of your ground station with the pcb.
 
 
-### Milestones [0.1.0]
+### Milestone [0.1.0]
 * pcb design first try
 
-### Milestones [0.0.1]
+### Milestone [0.0.1]
 * released Alpha
