@@ -2,4 +2,4 @@
 
 
 
-By now, there is the Alpha Version finished. You can already use this Version to fly. 
+By now, there is the Beta Version finished. You can already use this Version to fly. 
