@@ -1,5 +1,4 @@
 ### Not done:
-* implementing cesco1´s PSK modem instead FSK
 * magnetic sensor
 * display / Menu / buttons
 * buzzer
@@ -11,5 +10,8 @@ sorted by priority
 Programmers are always welcome
 
 ***
+###Done:
+* implementing cesco1´s PSK modem instead FSK
+
 
 
