@@ -4,6 +4,7 @@
 * display / Menu / buttons
 * buzzer
 * servo invert with jumper on the uno shield
+* implementing 270 degree servos
 
 sorted by priority
 
