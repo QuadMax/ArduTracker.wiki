@@ -1,7 +1,6 @@
 ### Not done:
 * magnetic sensor
 * buzzer
-* servo invert with jumper on the uno shield
 
 sorted by priority
 
@@ -12,6 +11,6 @@ Programmers are always welcome
 * implemented cesco1´s PSK modem instead FSK
 * implemented 270 degree servos
 * display / Menu / buttons
-
+* servo invert with jumper on the uno shield
 
 
