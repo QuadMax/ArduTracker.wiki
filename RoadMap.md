@@ -1,6 +1,7 @@
 ### Not done:
 * magnetic sensor
 * buzzer
+*[b]clean code up[/b]
 
 sorted by priority
 
