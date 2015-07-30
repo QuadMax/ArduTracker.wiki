@@ -4,7 +4,7 @@
 
 sorted by priority
 
-Programmers are always welcome
+Programmers are always welcome.
 
 ***
 ###Done:
