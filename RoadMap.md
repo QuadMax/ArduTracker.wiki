@@ -1,6 +1,7 @@
 ### Not done:
 * buzzer
 * show telemetry on display
+* adding support for 2 Line display
 * **clean code up**
 
 sorted by priority
