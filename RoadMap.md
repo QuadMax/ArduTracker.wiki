@@ -1,5 +1,6 @@
 ### Not done:
 * buzzer
+* show telemetry on display
 * **clean code up**
 
 sorted by priority
