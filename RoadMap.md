@@ -1,5 +1,4 @@
 ### Not done:
-* magnetic sensor
 * buzzer
 * **clean code up**
 
@@ -9,6 +8,7 @@ Programmers are always welcome.
 
 ***
 ###Done:
+* implemented compass
 * implemented cesco1´s PSK modem instead FSK
 * implemented 270 degree servos
 * display / Menu / buttons
