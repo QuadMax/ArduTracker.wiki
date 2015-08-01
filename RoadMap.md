@@ -2,6 +2,7 @@
 * buzzer
 * show telemetry on display
 * adding support for 2 Line display
+* adding extrapolation to make movement really smooth
 * **clean code up**
 
 sorted by priority
