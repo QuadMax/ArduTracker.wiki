@@ -1,1 +1,1 @@
-Until there havn´t been implemented a mag sensor you must align your tracker to geographical north pole
+Just turn it on and place your plane near the tracker. You dont have to hold your plan direct to the tracker. It is totaly fine if your model stand on the ground at 1-2meter distance.
