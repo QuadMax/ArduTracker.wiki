@@ -1,1 +1,1 @@
-Just turn it on and place your plane near the tracker. You dont have to hold your plan direct to the tracker. It is totaly fine if your model stand on the ground at 1-2meter distance.
+Just turn it on and place your model near the tracker. You dont have to hold your model direct to the tracker. It is totaly fine if your model stand on the ground at 1-2meter distance.
