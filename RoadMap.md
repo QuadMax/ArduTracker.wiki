@@ -9,6 +9,13 @@ sorted by priority
 
 Programmers are always welcome.
 
+###Some ideas:
+* add support for other protocols:
+   * FRSKY
+   * HOTT
+   
+
+
 ***
 ###Done:
 * implemented compass
