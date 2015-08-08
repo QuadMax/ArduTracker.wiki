@@ -9,13 +9,6 @@ sorted by priority
 
 Programmers are always welcome.
 
-###Some ideas:
-* add support for other protocols:
-   * FRSKY
-   * HOTT
-   
-
-
 ***
 ###Done:
 * implemented compass
@@ -25,3 +18,7 @@ Programmers are always welcome.
 * servo invert with jumper on the uno shield
 
 
+###Some ideas (actually not planned!):
+* add support for other protocols:
+   * FRSKY
+   * HOTT
