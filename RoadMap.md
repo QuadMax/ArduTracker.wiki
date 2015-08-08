@@ -17,6 +17,7 @@ Programmers are always welcome.
 * display / Menu / buttons
 * servo invert with jumper on the uno shield
 
+***
 
 ###Some ideas (actually not planned!):
 * add support for other protocols:
