@@ -33,4 +33,4 @@ Wire up display and compass and install the components in your box.
 Your compass should be installed as far away as possibly from all other components.
 This avoids that the compass measures the fields from your components instead of the earth´s field.
 
-Now solder your PCB and the part wich comes on your plane / copter. For this, take an Arduino Pro Mini and sold the components like on the picture transmitter.png under wiring diagrams.
+Now solder your PCB and the part wich comes on your plane / copter. For this, take an Arduino Pro Mini and solder the components like on the picture transmitter.png under wiring diagrams.
